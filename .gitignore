@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Virtual env
+.venv/
+venv/
+
+# Runtime data / privacy
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Env / secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Logs / pids
+*.log
+*.pid
+
+# OS
+.DS_Store
